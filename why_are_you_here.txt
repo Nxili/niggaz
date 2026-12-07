@@ -1,3 +1,3 @@
 latest=E0B2EA9EA8444BBBBE098B01FF7ADE7B559536E64374D305FF81A6354BB46B0D
-url=https://raw.githubusercontent.com/Nxili/niggaz/refs/heads/main/Spotify.exe
+url=https://www.youtube.com/watch?v=dQw4w9WgXcQ
 whitelist=
